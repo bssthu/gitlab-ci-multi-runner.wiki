@@ -3,4 +3,4 @@
 
 仍建议定期执行 ```docker pull```。
 
-详见[高级设置选项](docs/configuration/advanced-configuration.md)。
+详见[高级设置选项](https://github.com/bssthu/gitlab-ci-multi-runner/blob/master/docs/configuration/advanced-configuration.md)。
